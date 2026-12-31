@@ -184,7 +184,7 @@ typing-extensions==4.8.0
     #   mashumaro
     #   pydantic
     #   sqlfluff
-urllib3==1.26.18
+urllib3==1.26.20
     # via
     #   dbt-core
     #   requests
